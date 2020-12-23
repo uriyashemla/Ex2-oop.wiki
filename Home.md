@@ -2,11 +2,18 @@
 
 # Welcome to the Pokémon Challenge
 
+Play with your agents and collect Pokémons as much as possible!
+
+***
+
+# Welcome
+
+To start the game, you should enter your ID and pick a level.
+
+
+# Introduction
+
 In this game, your agents need to collect Pokémons as much as possible to get the highest score.
-
-To start the game, you should enter your ID and pick a level:
-
-
 
 
 ## **Enjoy!**
