@@ -13,8 +13,8 @@ This method uses BFS algorithm and returns the distance of the shortest path bet
 ## shortestPath (int src, int dest) 
 This method uses BFS algorithm and finds the shortest path and returns a list of all the nodes that the path is going throgh from src to dest.
 
-## save
+## save (String file)
 Graph object serialization (to JSON file)
 
-## load
+## load (String file)
 Graph object deserialization (from JSON file)
