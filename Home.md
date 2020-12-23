@@ -8,13 +8,13 @@ Play with your agents and collect Pokémons as much as possible!
 
 # Welcome
 
-To start the game, you should enter your ID and pick a level
+To start the game, you should enter your ID and a level
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cx8nJN4/poke.png" alt="poke" border="0"></a>
 
 # Introduction
 
-In this game, your agents need to collect Pokémons as much as possible to get the highest score.
+In this game, the agents need to collect pokémons as much as possible to get the highest score (each pokémon has a different value).
 
 
 ## **Enjoy!**
