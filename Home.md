@@ -8,8 +8,9 @@ Play with your agents and collect Pokémons as much as possible!
 
 # Welcome
 
-To start the game, you should enter your ID and pick a level.
+To start the game, you should enter your ID and pick a level
 
+![](https://ibb.co/Tr03cH9)
 
 # Introduction
 
