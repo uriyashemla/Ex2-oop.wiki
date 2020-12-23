@@ -10,7 +10,7 @@ Play with your agents and collect Pokémons as much as possible!
 
 To start the game, you should enter your ID and pick a level
 
-![](https://ibb.co/Tr03cH9)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/cx8nJN4/poke.png" alt="poke" border="0"></a>
 
 # Introduction
 
