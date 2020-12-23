@@ -8,6 +8,6 @@ Checks to which node should the agent continue to get to his Pokémon the fastes
 
 
 # Run
-Runs the game. 
-## Good luck!
+Runs the game.
+## **_Good luck!_**
 
