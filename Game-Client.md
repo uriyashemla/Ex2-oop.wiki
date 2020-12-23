@@ -1,7 +1,7 @@
 ## Arena
 
 This class represent all the charecters in the game.
-A multi agents Arena, which move on a graph - grabs Pokemons and avoid the zombies.
+A multi agents Arena, which move on a graph and grabs Pokemons.
 In this class, we use updateEdge method to update the location of the pokemon.
 
 Also, you'll find the methods: 
