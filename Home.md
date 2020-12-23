@@ -2,7 +2,7 @@
 
 # Welcome to the Pokémon Challenge
 
-In this game, you need to collect Pokémons as much as possible to get the highest score.
+In this game, your agents need to collect Pokémons as much as possible to get the highest score.
 
 ## **Enjoy!**
 
