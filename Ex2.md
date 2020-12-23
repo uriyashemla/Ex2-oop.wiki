@@ -1,13 +1,13 @@
 # Init
-Sets the arena and the frame of the game, load a graph from the server, get the Pokémons and the agents and update the edges.
+Init the game - sets the arena and the frame of the game, load a graph and get the pokémons from the server, put the agents in a strategic location and then update the edges.
 
 # NextNode
-Checks to which node should the agent continue to get to his Pokémon the fastest he can by the shortest path.
- 
-# MoveAgents
+Finds the next node that the agent should continue towords the pokémon, the fastest he can by the shortest path.
 
+# MoveAgents
+Moves the agents on the graph. Updating the agents and the pokémons in the game and moving the agents towards their targets.
 
 # Run
 Runs the game.
-## **_Good luck!_**
+### **_Good luck!_**
 
