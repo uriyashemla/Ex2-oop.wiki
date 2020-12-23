@@ -11,7 +11,7 @@ Also, you'll find the methods:
 ##  Agent
 This class represent the agents.
 
-You'll find the methods:
+In this class, you'll find the methods:
 
 `update`- that update the agents. 
 
